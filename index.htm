@@ -10,15 +10,16 @@
 <body>
 	<h1>Entrez les informations de votre animal de compagnie</h1>
 	<!-- formulaire ici -->
-	<form>
+	<form name="frmAnimal">
 		<label for="Nom de l'animal">Nom:<span>*</span></label>
-		<input type="text" id="Nom" name="Nom">
+		<input type="text" id="txtNom" name="Nom">
 		<label for="Age">âge:<span>*</span></label>
-		<input type="text" id="Age" name="Age"/>
+		<input type="text" id="txtAge" name="Age"/>
 		<div>
 			<input type="button" value="ENVOYER" />   
 			<input type="button" value="RÉINITIALISER"/>
 		</div>
+		<label id="lblMessageErreur"></label>
 	</form>
 </body>
 </html>
